@@ -56,12 +56,23 @@ Example:
 
 ## Deployment
 
-This site is automatically deployed to GitHub Pages when you push to the main branch. Make sure GitHub Pages is enabled in your repository settings:
+This site is automatically deployed to GitHub Pages using GitHub Actions when you push to the main branch.
+
+### Setup GitHub Pages
 
 1. Go to repository Settings
 2. Navigate to Pages section
-3. Set source to "Deploy from a branch"
-4. Select the main/master branch
-5. Click Save
+3. Under "Build and deployment":
+   - Set **Source** to "GitHub Actions"
+4. Push changes to the main/master branch
+
+The GitHub Actions workflow will automatically build and deploy your site.
 
 Your site will be available at: `https://[username].github.io/npages/`
+
+### Manual Deployment
+
+You can also trigger a deployment manually:
+1. Go to the Actions tab in your repository
+2. Select the "Deploy Jekyll site to Pages" workflow
+3. Click "Run workflow"
